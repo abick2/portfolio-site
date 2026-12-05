@@ -3,6 +3,7 @@ import { Archivo } from "next/font/google";
 import Backdrop from "@/components/Backdrop";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import SiteChrome from "@/components/SiteChrome";
 import { profile } from "@/data/profile";
 import "./globals.css";
 
@@ -32,11 +33,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           >
             Skip to content
           </a>
-          <Nav />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <Footer />
+          <SiteChrome nav={<Nav />} footer={<Footer />}>
+            <main id="main" className="flex-1">
+              {children}
+            </main>
+          </SiteChrome>
         </div>
       </body>
     </html>
