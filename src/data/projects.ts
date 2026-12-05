@@ -62,7 +62,7 @@ export const projects: Project[] = [
       alt: "The training site's Today view: the day's workout, the week's mileage, and what is up next.",
     },
     body: [
-      "A simple UI for viewing triathlon (or running) training plans, and a customized agent to streamline the training plan build process.",
+      "A UI for viewing triathlon (or running) training plans connected to an agent that builds them, customized with Strava data.",
     ],
     gallery: [],
     links: [
