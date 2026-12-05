@@ -21,3 +21,7 @@ next-env.d.ts
 # Old design-sync tooling (local only)
 .design-sync/
 .ds-sync/
+
+# Locally installed agent skills (npx skills)
+.agents/
+skills-lock.json
