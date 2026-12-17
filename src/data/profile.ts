@@ -1,7 +1,7 @@
 export const profile = {
   name: "Andrew Bickford",
   /** The portrait label in the hero, and the page description. */
-  role: "Engineering & strategy · Washington, DC",
+  role: "AI, Space, & National Security · Washington, DC",
 
   // TODO: placeholder copy. Opens the "Get to know me better" section.
   about: [
