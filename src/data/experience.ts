@@ -20,18 +20,11 @@ export interface Role {
 
 export const roles: Role[] = [
   {
-    id: "nro-intern",
+    id: "nro",
     org: "National Reconnaissance Office",
-    title: "Engineering Intern",
-    period: "Summer 2023",
+    title: "Enterprise Test and Studies Lead",
+    period: "May 2026 — now",
     track: "defense",
-  },
-  {
-    id: "deloitte",
-    org: "Deloitte",
-    title: "Consulting Intern",
-    period: "Summer 2024",
-    track: "commercial",
   },
   {
     id: "ibm",
@@ -41,10 +34,17 @@ export const roles: Role[] = [
     track: "commercial",
   },
   {
-    id: "nro",
+    id: "deloitte",
+    org: "Deloitte",
+    title: "Consulting Intern",
+    period: "Summer 2024",
+    track: "commercial",
+  },
+  {
+    id: "nro-intern",
     org: "National Reconnaissance Office",
-    title: "Enterprise Test and Studies Lead",
-    period: "May 2026 — now",
+    title: "Engineering Intern",
+    period: "Summer 2023",
     track: "defense",
   },
 ];
