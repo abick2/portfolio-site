@@ -19,10 +19,11 @@ export interface PersonalRecord {
 export const running: PersonalRecord[] = [
   {
     event: "Marathon",
-    time: "2:37:31",
+    time: "2:37:30",
     race: "Marine Corps Marathon",
     date: "Oct 25, 2026",
     headline: true,
+    detail: "6:01 / mi",
   },
   {
     event: "Half marathon",
